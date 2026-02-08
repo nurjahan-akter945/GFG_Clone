@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">GeeksforGeeks</div>
+            <input type="text" class="search-box" placeholder="Search">
+
+        </div>
+    </header>
+    <nav>
+        <ul class="nav-links">
+            <li><a href="#">Tutorials</a></li>
+            <li><a href="#">Practice</a></li>
+            <li><a href="#">Jobs</a></li>
+            <li><a href="#">Courses</a></li>
+            <li><a href="#">Gate</a></li>
+        </ul>
+        <div class="menu-toggle">
+            ☰
+        </div>
+    </nav>
+    <!-- hero section -->
+     <section class="hero">
+        <h1>Welcome to GeeksforGeeks</h1>
+        <p>Learn coding, solve problems and crack your dream job! </p>
+     </section>
+     <!-- content section -->
+      <section class="content">
+        <div class="card">
+            <h2>Data Structures</h2>
+            <p>Explore arrays, linked lists, trees and graphs in depth</p>
+        </div>
+        <div class="card">
+            <h2>Algorithms</h2>
+            <p>Learn about searching, sorting, recursion and dynamic programming</p>
+        </div>
+        <div class="card">
+            <h2>Web Developers</h2>
+            <p>HTML, CSS, JavaScript, react - everything to build websites</p>
+        </div>
+      </section>
+      <!-- footer -->
+       <footer>
+        <p>&copy; 2026 GeeksforGeeks Clone. All rights reserved.</p>
+       </footer>
+
+
+
+       
+       <script>
+            let menuToggle = document.querySelector('.menu-toggle');
+            let navLinks = document.querySelector('.nav-links');
+
+            menuToggle.addEventListener('click', () => {
+                navLinks.classList.toggle('active');
+                });
+        </script>
+
+
+</body>
+</html>
